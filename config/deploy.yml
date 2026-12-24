@@ -5,7 +5,7 @@
 service: runark
 
 # Name of the container image.
-image: ghcr.io/jorgeperis/runark
+image: jorgeperis/runark
 
 # Deploy to these servers.
 servers:
