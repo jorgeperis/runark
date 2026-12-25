@@ -102,7 +102,7 @@ GEM
     crass (1.0.9)
     css-zero (4.3.1)
       railties (>= 8.0)
-    csv (3.3.7)
+    csv (3.4.0)
     date (3.6.0)
     debug (1.13.2)
       irb (~> 1.17)
@@ -299,7 +299,7 @@ GEM
     regexp_parser (2.10.0)
     reline (0.8.0)
       io-console (~> 0.9)
-    resend (1.24.0)
+    resend (1.24.1)
       base64
       httparty (>= 0.22.0)
     rspec-core (3.13.7)
